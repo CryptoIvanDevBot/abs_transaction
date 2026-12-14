@@ -1,0 +1,2 @@
+web3>=7.12,<8
+python-dotenv>=1,<2
